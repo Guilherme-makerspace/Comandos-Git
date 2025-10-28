@@ -1,4 +1,4 @@
-🧩 Aula Prática --- Git Completo e Avançado 
+🧩 Aula Prática --- Git Completo e Avançado (Parte 1 de 4)
 ========================================================
 
 🎯 Objetivo Geral
@@ -242,7 +242,7 @@ git remote -v
 🧱 21. `git fetch` (Conexão Remota)
 -----------------------------------
 
-O comando `git fetch` permite atualizar o repositório local com as informações do remoto sem mesclar automaticamente. Isso é essencial para projetos colaborativos onde múltiplos desenvolvedores estão fazendo commits simultâneos.
+O comando `git fetch` permite atualizar o repositório local com as informações do remoto sem mesclar automaticamente. Isso é essencial para projetos colaborativos onde múltiplos desenvolvedores estão fazendo commits simultâeos.
 
 > **Situação-problema:** Um colega adicionou autenticação OAuth e tokens expirados. Usando `fetch`, você analisa primeiro:
 
@@ -391,3 +391,21 @@ git cherry-pick 3c5fd31
 
 ```
 
+🛠️ 33. Ferramentas Auxiliares (Ex: Gitfluence)
+-----------------------------------------------
+
+Para além dos comandos nativos, existem ferramentas de comunidade que facilitam o aprendizado e o uso do Git. O **Gitfluence** é um exemplo popular de ferramenta online (um "cheatsheet interativo" ou "mago") que ajuda a encontrar o comando certo para uma tarefa.
+
+Você descreve o que quer fazer em linguagem simples (ex: "quero desfazer meu último commit") e a ferramenta sugere o comando Git apropriado (ex: `git revert HEAD` ou `git reset HEAD~1`). Isso é muito útil para iniciantes que estão aprendendo os comandos ou para usuários experientes que precisam lembrar de operações menos comuns.
+
+```
+# Exemplo de uso (Conceitual - O que a ferramenta faz):
+# Usuário seleciona: "Eu quero... modificar meu último commit"
+# Gitfluence sugere: git commit --amend
+
+```
+
+📘 Créditos
+-----------
+
+Material criado para fins educacionais na aula prática de Git Local, ministrada por Anderson R. M. Gomes 🧑‍🏫
