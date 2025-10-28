@@ -1,6 +1,5 @@
 🧩 Aula Prática --- Git Completo e Avançado (Parte 1 de 4)
 ========================================================
-
 🎯 Objetivo Geral
 -----------------
 
@@ -404,6 +403,78 @@ Você descreve o que quer fazer em linguagem simples (ex: "quero desfazer meu ú
 # Gitfluence sugere: git commit --amend
 
 ```
+
+🤝 Guia Prático: Adicionando Colaboradores no GitHub
+====================================================
+
+📋 Passo a Passo Detalhado
+--------------------------
+
+Uma coisa importante antes de começar: para convidar alguém, você precisa ser o **proprietário** do repositório ou ter **permissões de administrador** nele.
+
+### 1\. Acesse o Repositório Desejado
+
+Primeiro, vá até a página principal do repositório privado no GitHub onde você quer adicionar o colaborador.
+
+### 2\. Vá para Configurações (Settings)
+
+Na página do repositório, olhe para a barra de navegação principal (onde tem "Code", "Issues", "Pull Requests"). Clique na aba **"Settings"** (Configurações). Ela geralmente é a última opção à direita.
+
+### 3\. Gerencie o Acesso (Collaborators)
+
+Já dentro das configurações, procure no menu lateral esquerdo por **"Collaborators"** (Colaboradores) e clique lá. Em algumas interfaces, essa opção pode estar dentro de "Manage access" (Gerenciar acesso).
+
+### 4\. Convide um Colaborador
+
+Agora você está na página de gerenciamento. Procure e clique no botão verde **"Add people"** (Adicionar pessoas) ou "Invite a collaborator" (Convidar um colaborador).
+
+### 5\. Adicione o Usuário
+
+Uma caixa de diálogo vai aparecer. É aqui que você digita o **nome de usuário** do GitHub, o **e-mail** associado à conta do GitHub, ou o nome completo da pessoa que você deseja convidar.
+
+> Situação-problema: Não consigo encontrar o usuário.
+>
+> Solução: Verifique se você está digitando o nome de usuário exato do GitHub (ex: ana-silva-dev) e não o nome de exibição (ex: "Ana Silva"). Lembre-se que o e-mail também deve ser aquele que o usuário utiliza em sua conta principal do GitHub.
+
+### 6\. Defina o Nível de Permissão
+
+Depois de selecionar o usuário, você precisa escolher o nível de permissão (Role) que ele terá no repositório. Essa parte é importante! As permissões mais comuns são:
+
+-   **Read (Leitura):** Pode ver o código, clonar e baixar, mas não pode fazer `push` (enviar alterações).
+
+-   **Write (Escrita):** Pode fazer `push` das suas alterações para o repositório. (Esta é a permissão mais comum para desenvolvedores da equipe).
+
+-   **Admin (Administrador):** Tem controle total, incluindo acesso a configurações sensíveis e gerenciamento de outros colaboradores.
+
+> **Nota de Segurança:** Pense bem antes de escolher a permissão, aplicando o "Princípio do Menor Privilégio". Dê apenas o acesso estritamente necessário para a tarefa do colaborador.
+
+### 7\. Envie o Convite
+
+Tudo pronto? Agora é só clicar em "Add
+
+$$username$$
+
+to this repository" (Adicionar
+
+$$usuário$$
+
+a este repositório) para confirmar e enviar o convite.
+
+### 8\. Aguarde a Aceitação
+
+Pronto! O usuário vai aparecer na sua lista de colaboradores com o status **"Pending"** (Pendente) até que ele aceite o convite.
+
+> **Importante:** O convite não é automático! O colaborador **precisa** acessar o e-mail associado à sua conta do GitHub e clicar no link de aceitação para ter, de fato, acesso ao repositório.
+
+⚠️ Considerações Finais
+-----------------------
+
+Para terminar, algumas considerações finais:
+
+-   **Limites de Colaboradores:** Boas notícias! Contas GitHub Free (gratuitas) permitem um número ilimitado de colaboradores em repositórios privados.
+
+-   **Organizações:** Se sua equipe está crescendo ou você tem múltiplos projetos, vale a pena dar uma olhada nas "Organizações" do GitHub. Elas oferecem um gerenciamento de permissões muito mais robusto e centralizado (por equipes) do que um repositório pessoal.
+
 
 📘 Créditos
 -----------
