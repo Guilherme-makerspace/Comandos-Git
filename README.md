@@ -391,3 +391,8 @@ git cherry-pick 3c5fd31
 
 ```
 
+
+📘 Créditos
+-----------
+
+Material criado para fins educacionais na aula prática de Git Local, ministrada por Anderson R. M. Gomes 🧑‍🏫
